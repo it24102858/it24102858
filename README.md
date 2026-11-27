@@ -150,3 +150,12 @@ while learning:
 **Thanks for visiting my profile! 🚀**
 
 </div>
+
+
+<div align="center">
+
+## 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/it24102858/it24102858/output/github-snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
