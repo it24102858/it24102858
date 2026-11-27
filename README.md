@@ -156,6 +156,6 @@ while learning:
 
 ## 🐍 Contribution Snake
 
-<img src="https://raw.githubusercontent.com/it24102858/it24102858/output/github-snake.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/it24102858/it24102858/output/github-snake.svg" width="100%" alt="Contribution Snake" />
 
 </div>
